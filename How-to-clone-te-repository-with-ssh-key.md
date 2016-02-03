@@ -59,9 +59,17 @@ then push your branch to the repo (notice that git does not request any password
 `git push origin <firstname>-<lastname>-test-branch`
 
 Navigate to the branches list webpage in your browser using this link [https://github.com/alliance119/assets-db/branches](https://github.com/alliance119/assets-db/branches) and find your branch here. Anyone may pull your branch from here now.
+
 Try to pull someones branch to your repo (use mine one for example). Return to your terminal window and enter:
+
 `git checkout vitalii-ielakov-test-branch`
+
 then review the firstfile.txt by running:
+
 `cat firstfile.txt`
+
 You have to get the following output:
+
 `vitalii ielakov first file in the repo`
+
+That's it for now. Learn git on codeacademy [https://www.codecademy.com/es/learn/learn-git](https://www.codecademy.com/es/learn/learn-git).
