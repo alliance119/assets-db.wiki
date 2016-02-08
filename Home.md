@@ -20,6 +20,7 @@ Welcome to the assets-db wiki!
 * Git [https://ru.wikipedia.org/wiki/Git](https://ru.wikipedia.org/wiki/Git)
 
 **Project related links:**
+
 1. Link to our project on YouTrack:
 [https://alliance119.myjetbrains.com/youtrack/issues/ADB](https://alliance119.myjetbrains.com/youtrack/issues/ADB)
 
@@ -32,6 +33,7 @@ git@github.com:alliance119/assets-db.git
 * prod: [http://assets-db.alliance119.tk/](http://assets-db.alliance119.tk/)
 
 **Trainings/guides links:**
+
 1. Frontend:
 * html/css [https://htmlacademy.ru/](https://htmlacademy.ru/)
 
