@@ -21,16 +21,16 @@ Welcome to the assets-db wiki!
 
 **Project related links:**
 
-1. Link to our project on YouTrack:
+* Link to our project on YouTrack:
 [https://alliance119.myjetbrains.com/youtrack/issues/ADB](https://alliance119.myjetbrains.com/youtrack/issues/ADB)
 
-2. Links to clone the repo via git (generate and add a public key first and read [this](https://github.com/alliance119/assets-db/wiki/How-to-clone-the-repository-with-ssh-key)):
+* Links to clone the repo via git (generate and add a public key first and read [this](https://github.com/alliance119/assets-db/wiki/How-to-clone-the-repository-with-ssh-key)):
 git@github.com:alliance119/assets-db.git
 
-3. Our servers:
-* dev: [http://assets-db-dev.alliance119.tk/](http://assets-db-dev.alliance119.tk/)
-* qa: [http://assets-db-qa.alliance119.tk/](http://assets-db-qa.alliance119.tk/)
-* prod: [http://assets-db.alliance119.tk/](http://assets-db.alliance119.tk/)
+* Our servers:
+`dev: [http://assets-db-dev.alliance119.tk/](http://assets-db-dev.alliance119.tk/)`
+`qa: [http://assets-db-qa.alliance119.tk/](http://assets-db-qa.alliance119.tk/)`
+`prod: [http://assets-db.alliance119.tk/](http://assets-db.alliance119.tk/)`
 
 **Trainings/guides links:**
 
