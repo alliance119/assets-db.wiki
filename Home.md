@@ -25,19 +25,17 @@ Welcome to the assets-db wiki!
 [https://alliance119.myjetbrains.com/youtrack/issues/ADB](https://alliance119.myjetbrains.com/youtrack/issues/ADB)
 
 * Links to clone the repo via git (generate and add a public key first and read [this](https://github.com/alliance119/assets-db/wiki/How-to-clone-the-repository-with-ssh-key)):
-git@github.com:alliance119/assets-db.git
+`git@github.com:alliance119/assets-db.git`
 
 * Our servers:
-`dev: [http://assets-db-dev.alliance119.tk/](http://assets-db-dev.alliance119.tk/)`
-`qa: [http://assets-db-qa.alliance119.tk/](http://assets-db-qa.alliance119.tk/)`
-`prod: [http://assets-db.alliance119.tk/](http://assets-db.alliance119.tk/)`
+    **dev**: [http://assets-db-dev.alliance119.tk/](http://assets-db-dev.alliance119.tk/)
+    **qa**: [http://assets-db-qa.alliance119.tk/](http://assets-db-qa.alliance119.tk/)
+    **prod**: [http://assets-db.alliance119.tk/](http://assets-db.alliance119.tk/)
 
 **Trainings/guides links:**
 
-1. Frontend:
 * html/css [https://htmlacademy.ru/](https://htmlacademy.ru/)
 
-2. Frontend/backend:
 * js [https://www.codecademy.com/learn/javascript](https://www.codecademy.com/learn/javascript)
 
 * jquery
@@ -46,12 +44,10 @@ git@github.com:alliance119/assets-db.git
 
 * json [https://www.codecademy.com/courses/javascript-beginner-en-xTAfX/0/1](https://www.codecademy.com/courses/javascript-beginner-en-xTAfX/0/1)
 
-3. Everyone:
 * git [https://www.codecademy.com/learn/learn-git](https://www.codecademy.com/learn/learn-git)
 
-4. Backend:
 * nodejs (first link is good to read for all. Describes the architecture of the project)
-**!!!**[http://www.nodebeginner.ru/](http://www.nodebeginner.ru/)
+[http://www.nodebeginner.ru/](http://www.nodebeginner.ru/)
 [https://www.youtube.com/watch?v=-j5BwUjTE7w](https://www.youtube.com/watch?v=-j5BwUjTE7w)
 [http://nodeguide.ru/doc/](http://nodeguide.ru/doc/)
 * mysql [https://www.codecademy.com/learn/learn-sql](https://www.codecademy.com/learn/learn-sql)
